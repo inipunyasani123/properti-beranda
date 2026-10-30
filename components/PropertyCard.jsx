@@ -13,7 +13,7 @@ export default function PropertyCard({ item }) {
         <span className={`absolute left-3 top-3 rounded-full px-3 py-1 text-xs font-semibold text-white ${item.status === 'Dijual' ? 'bg-forest' : 'bg-gold'}`}>{item.status}</span>
       </div>
       <div className="px-2 pt-4">
-        <p className="text-[11px] font-bold uppercase tracking-[0.15em] text-gold">{item.jenisProperti}</p>
+        <p className="text-xs font-bold uppercase tracking-[0.15em] text-gold">{item.jenisProperti}</p>
         <h3 className="mt-1 line-clamp-2 font-display text-lg leading-snug text-ink transition-colors group-hover:text-forest">{item.judul}</h3>
         <p className="mt-1.5 flex items-center gap-1 text-sm text-muted"><MapPin size={14} /> {item.lokasi.kecamatan}, {item.lokasi.kota}</p>
         {item.suasana && (
