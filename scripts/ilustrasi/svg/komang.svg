@@ -47,16 +47,7 @@
       <rect x="226.9" y="200" width="186.2" height="268" fill="url(#cahaya)"/>
       <ellipse cx="320" cy="252" rx="103.1" ry="26" fill="#926242" opacity=".35" filter="url(#lembut)"/>
     </g>
-  <circle cx="262" cy="388" r="26" fill="url(#pipi)"/><circle cx="378" cy="388" r="26" fill="url(#pipi)"/><path d="M 326 354 C 332 378 338 390 330 398 C 324 402 314 402 308 397" fill="none" stroke="#875a3d" stroke-width="3.5" stroke-linecap="round"/>
-    <ellipse cx="318" cy="390" rx="16" ry="9" fill="#a06b48" opacity=".35"/><path d="M 292 424 C 306 436 334 436 348 424 C 336 446 304 446 292 424 Z" fill="#985542"/>
-    <path d="M 290 423 C 306 437 334 437 350 423" fill="none" stroke="#63372b" stroke-width="3" stroke-linecap="round"/>
-    <path d="M 286 420 C 289 422 290 424 290 427 M 354 420 C 351 422 350 424 350 427" stroke="#895c3e" stroke-width="2.5" stroke-linecap="round" fill="none" opacity=".6"/><path d="M 263.1 338 C 270.1 327.5 290.1 327.5 297.1 338 C 290.1 344.3 270.1 344.3 263.1 338 Z" fill="#2a1c15"/>
-    <circle cx="276.1" cy="335" r="3.2" fill="#fff" opacity="0.85"/>
-    <path d="M 260.1 336 C 270.1 324.5 290.1 324.5 300.1 335" fill="none" stroke="#2a1c15" stroke-width="3" stroke-linecap="round"/>
-    <path d="M 342.9 338 C 349.9 327.5 369.9 327.5 376.9 338 C 369.9 344.3 349.9 344.3 342.9 338 Z" fill="#2a1c15"/>
-    <circle cx="355.9" cy="335" r="3.2" fill="#fff" opacity="0.85"/>
-    <path d="M 339.9 336 C 349.9 324.5 369.9 324.5 379.9 335" fill="none" stroke="#2a1c15" stroke-width="3" stroke-linecap="round"/>
-    <path d="M 258.1 312 C 272.1 302 290.1 302 304.1 310" fill="none" stroke="#1f1511" stroke-width="6.5" stroke-linecap="round"/><path d="M 381.9 312 C 367.9 302 349.9 302 335.9 310" fill="none" stroke="#1f1511" stroke-width="6.5" stroke-linecap="round"/>
+  
   <g>
     <path d="M 222.9 320 C 216.9 238 256 164 322 164 C 390 164 423.1 238 417.1 320 C 407.1 282 395.1 256 384 240 C 354 230 334 228 322 214 C 308 228 286 230 256 240 C 244.9 256 232.9 282 222.9 320 Z" fill="#1f1511"/>
     <path d="M 322 216 C 360 192 400 198 413.1 252" fill="none" stroke="#504845" stroke-width="4" stroke-linecap="round" opacity="0.45"/>

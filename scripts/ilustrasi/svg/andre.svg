@@ -49,16 +49,7 @@
       <rect x="218.07999999999998" y="200" width="203.84" height="268" fill="url(#cahaya)"/>
       <ellipse cx="320" cy="252" rx="111.92" ry="26" fill="#9d6e4d" opacity=".35" filter="url(#lembut)"/>
     </g>
-  <circle cx="262" cy="388" r="26" fill="url(#pipi)"/><circle cx="378" cy="388" r="26" fill="url(#pipi)"/><path d="M 326 354 C 332 378 338 390 330 398 C 324 402 314 402 308 397" fill="none" stroke="#916647" stroke-width="3.5" stroke-linecap="round"/>
-    <ellipse cx="318" cy="390" rx="16" ry="9" fill="#ac7954" opacity=".35"/><path d="M 292 424 C 306 433.6 334 433.6 348 424 C 336 443.2 304 443.2 292 424 Z" fill="#9f5d49"/>
-    <path d="M 290 423 C 306 434.6 334 434.6 350 423" fill="none" stroke="#673c2f" stroke-width="3" stroke-linecap="round"/>
-    <path d="M 286 420 C 289 422 290 424 290 427 M 354 420 C 351 422 350 424 350 427" stroke="#936848" stroke-width="2.5" stroke-linecap="round" fill="none" opacity=".6"/><path d="M 259.32 338 C 266.32 329 286.32 329 293.32 338 C 286.32 343.4 266.32 343.4 259.32 338 Z" fill="#2a1c15"/>
-    <circle cx="272.32" cy="335" r="3.2" fill="#fff" opacity="0.85"/>
-    <path d="M 256.32 336 C 266.32 326 286.32 326 296.32 335" fill="none" stroke="#2a1c15" stroke-width="3" stroke-linecap="round"/>
-    <path d="M 346.68 338 C 353.68 329 373.68 329 380.68 338 C 373.68 343.4 353.68 343.4 346.68 338 Z" fill="#2a1c15"/>
-    <circle cx="359.68" cy="335" r="3.2" fill="#fff" opacity="0.85"/>
-    <path d="M 343.68 336 C 353.68 326 373.68 326 383.68 335" fill="none" stroke="#2a1c15" stroke-width="3" stroke-linecap="round"/>
-    <path d="M 254.32 312 C 268.32 302 286.32 302 300.32 310" fill="none" stroke="#2b1d16" stroke-width="8" stroke-linecap="round"/><path d="M 385.68 312 C 371.68 302 353.68 302 339.68 310" fill="none" stroke="#2b1d16" stroke-width="8" stroke-linecap="round"/>
+  
   <g>
     <path d="M 212.07999999999998 326 C 204.07999999999998 236 254 150 326 148 C 406 146 439.92 210 429.92 324 C 419.92 292 411.92 268 392 250 C 354 236 312 236 286 222 C 272 246 250 262 222.07999999999998 280 C 216.07999999999998 294 214.07999999999998 310 212.07999999999998 326 Z" fill="#2b1d16"/>
     <path d="M 286 222 C 330 186 390 182 421.92 236" fill="none" stroke="#5a4f49" stroke-width="5" stroke-linecap="round" opacity="0.55"/>
